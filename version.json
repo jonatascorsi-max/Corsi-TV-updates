@@ -1,7 +1,7 @@
 {
-  "versionCode": 11,
-  "versionName": "2.2.4",
+  "versionCode": 12,
+  "versionName": "2.2.5",
   "apkUrl": "https://raw.githubusercontent.com/jonatascorsi-max/Corsi-TV-updates/main/app-release.apk",
-  "changelog": "DNS padrão atualizado para webdosdeuses.top.",
+  "changelog": "DNS padrão atualizado para soxcl.top; suporte a DNS manual mantido.",
   "forceUpdate": false
 }
