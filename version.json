@@ -1,7 +1,7 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2.6",
+  "versionCode": 14,
+  "versionName": "2.2.7",
   "apkUrl": "https://raw.githubusercontent.com/jonatascorsi-max/Corsi-TV-updates/main/app-release.apk",
-  "changelog": "Diagnóstico aprimorado para falhas de conexão.",
+  "changelog": "Correção de compatibilidade JSON no release e diagnóstico de conexão.",
   "forceUpdate": false
 }
