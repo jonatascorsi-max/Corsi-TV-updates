@@ -1,7 +1,7 @@
 {
-  "versionCode": 16,
-  "versionName": "2.2.9",
+  "versionCode": 17,
+  "versionName": "2.2.10",
   "apkUrl": "https://raw.githubusercontent.com/jonatascorsi-max/Corsi-TV-updates/main/app-release.apk",
-  "changelog": "Seletor simplificado nas séries para avançar/voltar 10 segundos ou pular episódios.",
+  "changelog": "Navegação de avanço e troca de episódio integrada à barra nativa do player nas séries.",
   "forceUpdate": false
 }
