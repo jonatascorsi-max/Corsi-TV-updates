@@ -1,7 +1,7 @@
 {
-  "versionCode": 17,
-  "versionName": "2.2.10",
+  "versionCode": 18,
+  "versionName": "2.2.11",
   "apkUrl": "https://raw.githubusercontent.com/jonatascorsi-max/Corsi-TV-updates/main/app-release.apk",
-  "changelog": "Navegação de avanço e troca de episódio integrada à barra nativa do player nas séries.",
+  "changelog": "Removido avanço e retrocesso em canais ao vivo; controles preservados em filmes e séries.",
   "forceUpdate": false
 }
